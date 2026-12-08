@@ -299,11 +299,11 @@ export function HomePage() {
               <img
                 src="/images/founder-profile-landscape.webp"
                 alt="Ryan Fonyam Asaah, Founder & CEO of RadevSecurity"
-                width={1140}
-                height={726}
+                width={1060}
+                height={600}
                 loading="lazy"
                 decoding="async"
-                className="aspect-[1140/726] w-full object-cover object-top"
+                className="aspect-[1060/600] w-full object-cover object-top"
               />
             </figure>
             <div className="lg:col-span-6 lg:col-start-7">
