@@ -16,7 +16,7 @@ function addSecurityHeaders(response: Response): Response {
   headers.set('Strict-Transport-Security', 'max-age=31536000; includeSubDomains; preload')
   headers.set(
     'Content-Security-Policy',
-    "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests",
+     "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests",
   )
   return new Response(response.body, { status: response.status, statusText: response.statusText, headers })
 }
