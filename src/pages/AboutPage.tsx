@@ -142,10 +142,6 @@ export function AboutPage() {
                   informed decisions, continuous improvement and accountability for the people,
                   systems and information a business depends on.”
                 </blockquote>
-                <p>
-                  As CEO, Ryan leads RadevSec&apos;s strategy and is committed to building a
-                  company known for professionalism, practical expertise and client trust.
-                </p>
               </div>
             </div>
           </div>
