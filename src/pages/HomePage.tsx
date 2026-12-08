@@ -297,13 +297,13 @@ export function HomePage() {
           <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
             <figure className="lg:col-span-5">
               <img
-                src="/images/founder-ryan-fonyam-asaah.webp"
-                alt="Ryan Fonyam Asaah, Founder and CEO of RadevSecurity."
-                width={1440}
-                height={2560}
+                src="/images/founder-portrait-4x5.webp"
+                alt="Ryan Fonyam Asaah, Founder & CEO of RadevSecurity"
+                width={800}
+                height={1000}
                 loading="lazy"
                 decoding="async"
-                className="aspect-[4/5] w-full object-cover object-[center_28%]"
+                className="aspect-[4/5] w-full object-cover object-top"
               />
             </figure>
             <div className="lg:col-span-6 lg:col-start-7">

@@ -109,13 +109,13 @@ export function AboutPage() {
           <div className="grid items-start gap-10 lg:grid-cols-12 lg:gap-16">
             <figure className="lg:col-span-5">
               <img
-                src="/images/founder-ryan-fonyam-asaah.webp"
-                alt="Ryan Fonyam Asaah, Founder and CEO of RadevSecurity."
-                width={1440}
-                height={2560}
+                src="/images/founder-portrait-4x5.webp"
+                alt="Ryan Fonyam Asaah, Founder & CEO of RadevSecurity"
+                width={800}
+                height={1000}
                 loading="lazy"
                 decoding="async"
-                className="aspect-[4/5] w-full object-cover object-[center_28%]"
+                className="aspect-[4/5] w-full object-cover object-top"
               />
             </figure>
             <div className="lg:col-span-6 lg:col-start-7">
@@ -127,31 +127,24 @@ export function AboutPage() {
               </p>
               <div className="mt-6 space-y-4 text-[0.9375rem] leading-[1.8] text-muted sm:text-base">
                 <p>
-                  Ryan Fonyam Asaah is the Founder and CEO of RadevSecurity (RadevSec), with a
-                  professional background in cybersecurity and hands-on experience in security
-                  operations, threat analysis, vulnerability management, and security
-                  infrastructure.
+                  Ryan&apos;s approach to cybersecurity comes from hands-on experience:
+                  understanding real-world risks, finding the weaknesses, and turning them into
+                  practical steps that strengthen an organization&apos;s security.
                 </p>
                 <p>
-                  His approach to cybersecurity is rooted in practical experience: understanding
-                  real-world security risks, identifying weaknesses, and developing actionable
-                  measures to strengthen organizational security.
+                  His background spans security operations, threat analysis, vulnerability
+                  management and security infrastructure. He founded RadevSec to help businesses
+                  take a more proactive, structured approach to cybersecurity, with solutions
+                  matched to each client&apos;s needs.
                 </p>
+                <blockquote className="border-l-2 border-brand pl-5 font-serif text-xl italic leading-snug text-ink/75">
+                  “Effective cybersecurity isn&apos;t about deploying tools. It&apos;s about
+                  informed decisions, continuous improvement and accountability for the people,
+                  systems and information a business depends on.”
+                </blockquote>
                 <p>
-                  He founded RadevSecurity with the vision of helping businesses take a more
-                  proactive and structured approach to cybersecurity, combining technical
-                  expertise, responsible security practices, and solutions aligned with each
-                  client's needs.
-                </p>
-                <p>
-                  Ryan believes effective cybersecurity is not simply about deploying tools. It
-                  requires informed decisions, continuous improvement, accountability, and a
-                  commitment to protecting the people, systems, and information businesses depend
-                  on.
-                </p>
-                <p>
-                  As CEO, he leads RadevSecurity's strategic direction and is committed to building
-                  a company recognized for professionalism, practical expertise, and client trust.
+                  As CEO, Ryan leads RadevSec&apos;s strategy and is committed to building a
+                  company known for professionalism, practical expertise and client trust.
                 </p>
               </div>
             </div>

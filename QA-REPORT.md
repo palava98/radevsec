@@ -15,7 +15,7 @@
 - Added honest service, careers, contact and Insights content without fabricated clients,
   testimonials, credentials, statistics or published articles.
 - Added Ryan Fonyam Asaah's founder profile to the homepage and About page using the supplied
-  `profile pic.jpeg` portrait, optimized as `public/images/founder-ryan-fonyam-asaah.webp`.
+  `profile pic.jpeg` portrait, cropped and optimized as `public/images/founder-portrait-4x5.webp`.
 - Removed the visible service-package pricing sections and commercial pricing note from the
   homepage and Services page.
 - Added the supplied service imagery as optimized WebP assets with descriptive alternative text.
