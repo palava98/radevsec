@@ -109,13 +109,13 @@ export function AboutPage() {
           <div className="grid items-start gap-10 lg:grid-cols-12 lg:gap-16">
             <figure className="lg:col-span-5">
               <img
-                src="/images/founder-portrait-4x5.webp"
+                src="/images/founder-profile-landscape.webp"
                 alt="Ryan Fonyam Asaah, Founder & CEO of RadevSecurity"
-                width={800}
-                height={1000}
+                width={1140}
+                height={726}
                 loading="lazy"
                 decoding="async"
-                className="aspect-[4/5] w-full object-cover object-top"
+                className="aspect-[1140/726] w-full object-cover object-top"
               />
             </figure>
             <div className="lg:col-span-6 lg:col-start-7">
