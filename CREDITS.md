@@ -31,6 +31,7 @@ The following files were supplied in the project directory and are used in the w
 | `digital forensics.jpg` | Digital forensics and incident response | Supplied by user |
 | `threat intelligence.jpg` | Threat intelligence | Supplied by user |
 | `cloud computing.jpg` | Cloud security and migration | Supplied by user |
+| `profile pic.jpeg` | Ryan Fonyam Asaah founder profile | Supplied by user |
 
 The dashboard image is used only as a generic visual illustration and is not presented as a
 RadevSec product screenshot or evidence of a completed project.

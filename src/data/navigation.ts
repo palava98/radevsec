@@ -2,7 +2,6 @@ export const mainNavigation = [
   { label: 'About', to: '/about' },
   { label: 'Services', to: '/services' },
   { label: 'Approach', to: '/approach' },
-  { label: 'Insights', to: '/insights' },
   { label: 'Careers', to: '/careers' },
   { label: 'Contact', to: '/contact' },
 ] as const

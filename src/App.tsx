@@ -8,7 +8,6 @@ import { ContactPage } from './pages/ContactPage'
 import { CookiesPage } from './pages/CookiesPage'
 import { CareersPage } from './pages/CareersPage'
 import { HomePage } from './pages/HomePage'
-import { InsightsPage } from './pages/InsightsPage'
 import { NotFoundPage } from './pages/NotFoundPage'
 import { PrivacyPage } from './pages/PrivacyPage'
 import { ServicesPage } from './pages/ServicesPage'
@@ -23,9 +22,9 @@ export default function App() {
           <Route index element={<HomePage />} />
           <Route path="about" element={<AboutPage />} />
           <Route path="services" element={<ServicesPage />} />
-          <Route path="plans" element={<Navigate to="/services#packages" replace />} />
+          <Route path="plans" element={<Navigate to="/services" replace />} />
           <Route path="approach" element={<ApproachPage />} />
-          <Route path="insights" element={<InsightsPage />} />
+          <Route path="insights" element={<Navigate to="/" replace />} />
           <Route path="insights/article-template" element={<ArticleTemplatePage />} />
           <Route path="contact" element={<ContactPage />} />
           <Route path="careers" element={<CareersPage />} />

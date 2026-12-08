@@ -21,7 +21,7 @@ export function AboutPage() {
       />
 
       <PageHeader
-        index="02"
+         index="02"
         label="About RADEVSEC"
         title="Professional security, proprietary technology, measurable progress."
         intro="RadevSec combines professional cybersecurity services, proprietary software and measurable security management to help businesses strengthen their security posture."
@@ -104,10 +104,54 @@ export function AboutPage() {
         </div>
       </section>
 
+      <section id="founder" className="border-y border-line bg-smoke py-20 lg:py-28">
+        <div className="container-page">
+          <div className="grid items-start gap-10 lg:grid-cols-12 lg:gap-16">
+            <figure className="lg:col-span-5">
+              <img
+                src="/images/founder-profile-landscape.webp"
+                alt="Ryan Fonyam Asaah, Founder & CEO of RadevSecurity"
+                width={1060}
+                height={600}
+                loading="lazy"
+                decoding="async"
+                className="aspect-[1060/600] w-full object-cover object-top"
+              />
+            </figure>
+            <div className="lg:col-span-6 lg:col-start-7">
+              <p className="meta">Founder profile</p>
+              <h2 className="display-2 mt-4 text-ink">Meet Our Founder</h2>
+              <p className="mt-5 text-xl font-semibold text-ink">Ryan Fonyam Asaah</p>
+              <p className="mt-1 text-sm font-medium text-brand">
+                Founder &amp; CEO, RadevSecurity (RadevSec)
+              </p>
+              <div className="mt-6 space-y-4 text-[0.9375rem] leading-[1.8] text-muted sm:text-base">
+                <p>
+                  Ryan&apos;s approach to cybersecurity comes from hands-on experience:
+                  understanding real-world risks, finding the weaknesses, and turning them into
+                  practical steps that strengthen an organization&apos;s security.
+                </p>
+                <p>
+                  His background spans security operations, threat analysis, vulnerability
+                  management and security infrastructure. He founded RadevSec to help businesses
+                  take a more proactive, structured approach to cybersecurity, with solutions
+                  matched to each client&apos;s needs.
+                </p>
+                <blockquote className="border-l-2 border-brand pl-5 font-serif text-xl italic leading-snug text-ink/75">
+                  “Effective cybersecurity isn&apos;t about deploying tools. It&apos;s about
+                  informed decisions, continuous improvement and accountability for the people,
+                  systems and information a business depends on.”
+                </blockquote>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="border-y border-line bg-smoke py-20 lg:py-28">
         <div className="container-page">
           <SectionHeading
-            index="02"
+             index="03"
             label="Values"
             title="The standards we hold ourselves to."
             description="These values shape how engagements are scoped, delivered and reported."
@@ -134,7 +178,7 @@ export function AboutPage() {
       <section className="bg-charcoal py-20 text-white lg:py-28">
         <div className="container-page">
           <SectionHeading
-            index="03"
+             index="04"
             label="Operating context"
             title="Built for the realities of Cameroonian business."
             description="Our advice has to work in the environment an organisation actually operates, not in an idealised one."
@@ -177,7 +221,7 @@ export function AboutPage() {
       <section className="py-20 lg:py-28">
         <div className="container-page">
           <SectionHeading
-            index="04"
+             index="05"
             label="Our position"
             title="Evidence before appearance."
             description="Trust in a security provider should come from clear work, not decoration. This principle governs what appears on this website."
@@ -226,7 +270,7 @@ export function AboutPage() {
       </section>
 
       <CtaSection
-        index="05"
+         index="06"
         eyebrow="Work with RADEVSEC"
         title="Start with a clear conversation."
         description="Tell us about your organisation, your current concerns and the constraints you work within. We will use that conversation to establish whether a scoped engagement makes sense."

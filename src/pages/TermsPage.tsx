@@ -59,7 +59,7 @@ export function TermsPage() {
 
         <h2 id="services-subscriptions">Services and subscriptions</h2>
         <ul>
-          <li>Service packages are offered with monthly or annual billing. Prices are stated in USD.</li>
+          <li>Services are scoped according to the organisation's needs, agreed boundaries and written engagement terms.</li>
           <li>
             Where monthly instalments are offered, they are payment arrangements against an annual
             contract, not a separate monthly subscription.

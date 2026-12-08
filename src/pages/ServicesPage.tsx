@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Check } from 'lucide-react'
 import { Seo } from '../components/Seo'
-import { PricingSection } from '../components/sections/PricingSection'
 import { ArrowLink } from '../components/ui/ArrowLink'
 import { CtaSection } from '../components/ui/CtaSection'
 import { Notice } from '../components/ui/Notice'
@@ -102,19 +101,6 @@ export function ServicesPage() {
           </div>
         }
       />
-
-      <section className="border-b border-line bg-paper">
-        <div className="container-page py-8 lg:py-10">
-          <p className="meta">Service packages</p>
-          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted">
-            Compare the five structured cybersecurity engagements below. Prices are in USD and
-            billing can be monthly or annual.
-          </p>
-          <a href="#packages" className="mt-4 inline-block text-xs font-semibold text-ink underline decoration-brand/50 underline-offset-4 hover:decoration-brand">
-            Compare packages
-          </a>
-        </div>
-      </section>
 
       <section className="py-14 lg:py-20">
         <div className="container-page">
@@ -280,14 +266,12 @@ export function ServicesPage() {
         </div>
       </section>
 
-      <PricingSection />
-
       <CtaSection
         index="09"
         eyebrow="Scope an engagement"
         title="Tell us what needs protecting."
         description="Describe the systems, concerns and constraints you are working with. We will respond with a clear view of the service that fits and the information needed to scope it properly."
-        secondaryLabel="Compare Service Packages"
+        secondaryLabel="Contact RADEVSEC"
       />
     </>
   )
