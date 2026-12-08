@@ -1,26 +1,20 @@
 {
   "home": {
     "path": "/",
-    "title": "RADEVSEC — Practical Cybersecurity Services in Cameroon",
-    "description": "RADEVSEC provides practical cybersecurity services that help businesses identify vulnerabilities, manage digital risks and strengthen their security posture.",
+    "title": "Cybersecurity Company in Cameroon | RadevSec",
+    "description": "Protect your business with professional cybersecurity services from RadevSec. Explore security assessments, penetration testing, risk management and security solutions.",
     "ogType": "website"
   },
   "about": {
     "path": "/about",
-    "title": "About RADEVSEC — Cybersecurity Advisory in Cameroon",
-    "description": "Learn how RADEVSEC approaches cybersecurity: practical assessments, clear reporting, confidentiality and guidance adapted to the realities of Cameroonian businesses.",
+    "title": "About RadevSec | Cybersecurity Company in Cameroon",
+    "description": "Learn how RadevSec combines professional cybersecurity services, proprietary software and measurable security management to help businesses build stronger cyber resilience.",
     "ogType": "website"
   },
   "services": {
     "path": "/services",
-    "title": "Cybersecurity Services — Assessments, Training & Response | RADEVSEC",
-    "description": "Explore RADEVSEC services: vulnerability assessment, penetration testing, awareness training, cloud security, incident response, threat intelligence and compliance.",
-    "ogType": "website"
-  },
-  "plans": {
-    "path": "/plans",
-    "title": "Subscription Plans — Annual Cybersecurity Packages | RADEVSEC",
-    "description": "Compare RADEVSEC's five annual cybersecurity subscriptions in XAF, from foundational awareness training to governance, risk and compliance support.",
+    "title": "Cybersecurity Services in Cameroon | RadevSec",
+    "description": "Explore RadevSec security assessments, penetration testing, awareness training, cloud security, incident response, threat intelligence and risk management services.",
     "ogType": "website"
   },
   "approach": {

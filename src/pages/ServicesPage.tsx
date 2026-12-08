@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Check } from 'lucide-react'
 import { Seo } from '../components/Seo'
+import { PricingSection } from '../components/sections/PricingSection'
 import { ArrowLink } from '../components/ui/ArrowLink'
 import { CtaSection } from '../components/ui/CtaSection'
 import { Notice } from '../components/ui/Notice'
@@ -11,6 +12,41 @@ import { cn } from '../lib/utils'
 import seoData from '../data/seo.json'
 
 const seo = seoData.services
+
+const serviceImages: Record<string, { src: string; alt: string }> = {
+  'vulnerability-assessment-penetration-testing': {
+    src: '/images/service-penetration-testing.webp',
+    alt: 'Security professional working at a laptop during an assessment',
+  },
+  'endpoint-network-security-monitoring': {
+    src: '/images/service-network.webp',
+    alt: 'Orange network cables connected to server hardware',
+  },
+  'employee-security-awareness-training': {
+    src: '/images/service-training.webp',
+    alt: 'Professional discussion around a laptop during a training session',
+  },
+  'cloud-security-migration': {
+    src: '/images/service-security-analyst.webp',
+    alt: 'Security analyst working with a computer in a dark environment',
+  },
+  'digital-forensics-incident-response': {
+    src: '/images/service-security-analyst.webp',
+    alt: 'Security analyst working at a laptop',
+  },
+  'threat-intelligence': {
+    src: '/images/service-consulting.webp',
+    alt: 'Team collaborating around a table in a professional office',
+  },
+  'compliance-risk-assessments': {
+    src: '/images/service-consulting.webp',
+    alt: 'Business professionals collaborating in a meeting',
+  },
+  'custom-security-solutions': {
+    src: '/images/service-consulting.webp',
+    alt: 'Business professionals discussing a technology project',
+  },
+}
 
 export function ServicesPage() {
   const [activeId, setActiveId] = useState(services[0].id)
@@ -66,6 +102,19 @@ export function ServicesPage() {
           </div>
         }
       />
+
+      <section className="border-b border-line bg-paper">
+        <div className="container-page py-8 lg:py-10">
+          <p className="meta">Service packages</p>
+          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted">
+            Compare the five structured cybersecurity engagements below. Prices are in USD and
+            billing can be monthly or annual.
+          </p>
+          <a href="#packages" className="mt-4 inline-block text-xs font-semibold text-ink underline decoration-brand/50 underline-offset-4 hover:decoration-brand">
+            Compare packages
+          </a>
+        </div>
+      </section>
 
       <section className="py-14 lg:py-20">
         <div className="container-page">
@@ -137,8 +186,21 @@ export function ServicesPage() {
                           className="mt-1 hidden shrink-0 text-brand sm:block"
                         />
                       </div>
-                      <p className="mt-3 text-sm leading-relaxed text-muted">{service.summary}</p>
-                    </div>
+                       <p className="mt-3 text-sm leading-relaxed text-muted">{service.summary}</p>
+                       {serviceImages[service.id] ? (
+                         <figure className="mt-6 overflow-hidden border-t-2 border-brand">
+                           <img
+                             src={serviceImages[service.id].src}
+                             alt={serviceImages[service.id].alt}
+                             width={1200}
+                             height={800}
+                             loading="lazy"
+                             decoding="async"
+                             className="aspect-[16/7] w-full object-cover"
+                           />
+                         </figure>
+                       ) : null}
+                     </div>
                   </div>
 
                   <div className="mt-8 grid gap-8 sm:grid-cols-2">
@@ -218,12 +280,14 @@ export function ServicesPage() {
         </div>
       </section>
 
+      <PricingSection />
+
       <CtaSection
         index="09"
         eyebrow="Scope an engagement"
         title="Tell us what needs protecting."
         description="Describe the systems, concerns and constraints you are working with. We will respond with a clear view of the service that fits and the information needed to scope it properly."
-        secondaryLabel="Compare Subscription Plans"
+        secondaryLabel="Compare Service Packages"
       />
     </>
   )

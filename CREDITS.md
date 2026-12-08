@@ -13,3 +13,22 @@ the supplied artwork and are used without recolouring or redesigning the logo.
   downloaded through the Unsplash image endpoint.
 
 The images are stored locally so the deployed site does not depend on a third-party image host.
+
+## Supplied photography
+
+The following files were supplied in the project directory. Their original source platform,
+photographer and licence details were not included with the files, so commercial-use permission
+and attribution still require confirmation before public launch:
+
+| Original filename | Assigned use | Source / photographer | Status |
+|---|---|---|---|
+| `HOMEPAGE.jpg` | Homepage hero | Not provided | Attribution and licence confirmation required |
+| `ABOUT-SECTION.jpg` | About section | Not provided | Attribution and licence confirmation required |
+| `TRAINING.jpg` | Security awareness service | Not provided | Attribution and licence confirmation required |
+| `business-consulting.jpg` | Consulting and risk services | Not provided | Attribution and licence confirmation required |
+| `cybersecurity-analyst.jpg` | Technical security services | Not provided | Attribution and licence confirmation required |
+| `network security.jpg` | Network security services | Not provided | Attribution and licence confirmation required |
+| `penetration testing.jpg` | Assessment services | Not provided | Attribution and licence confirmation required |
+
+The dashboard image is used only as a generic visual illustration and is not presented as a
+RadevSec product screenshot or evidence of a completed project.

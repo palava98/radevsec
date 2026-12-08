@@ -39,7 +39,7 @@ const subjects = [
   'Incident response',
   'Threat intelligence',
   'Compliance and risk',
-  'Subscription plans',
+  'Service packages',
   'Other',
 ]
 
@@ -90,7 +90,7 @@ export function ContactForm() {
 
   const [fields, setFields] = useState<Fields>({
     ...initialFields,
-    subject: selectedPlan ? 'Subscription plans' : '',
+    subject: selectedPlan ? 'Service packages' : '',
   })
   const [errors, setErrors] = useState<FieldErrors>({})
   const [status, setStatus] = useState<FormStatus>('idle')
@@ -100,7 +100,7 @@ export function ContactForm() {
 
   useEffect(() => {
     if (selectedPlan) {
-      setFields((current) => ({ ...current, subject: 'Subscription plans' }))
+      setFields((current) => ({ ...current, subject: 'Service packages' }))
     }
   }, [selectedPlan])
 

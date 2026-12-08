@@ -1,4 +1,4 @@
-import { Route, Routes } from 'react-router-dom'
+import { Navigate, Route, Routes } from 'react-router-dom'
 import { ScrollManager } from './components/ScrollManager'
 import { Layout } from './components/layout/Layout'
 import { AboutPage } from './pages/AboutPage'
@@ -10,7 +10,6 @@ import { CareersPage } from './pages/CareersPage'
 import { HomePage } from './pages/HomePage'
 import { InsightsPage } from './pages/InsightsPage'
 import { NotFoundPage } from './pages/NotFoundPage'
-import { PlansPage } from './pages/PlansPage'
 import { PrivacyPage } from './pages/PrivacyPage'
 import { ServicesPage } from './pages/ServicesPage'
 import { TermsPage } from './pages/TermsPage'
@@ -24,7 +23,7 @@ export default function App() {
           <Route index element={<HomePage />} />
           <Route path="about" element={<AboutPage />} />
           <Route path="services" element={<ServicesPage />} />
-          <Route path="plans" element={<PlansPage />} />
+          <Route path="plans" element={<Navigate to="/services#packages" replace />} />
           <Route path="approach" element={<ApproachPage />} />
           <Route path="insights" element={<InsightsPage />} />
           <Route path="insights/article-template" element={<ArticleTemplatePage />} />

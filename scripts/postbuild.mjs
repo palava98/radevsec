@@ -39,7 +39,9 @@ function headFor(page) {
     <meta name="twitter:title" content="${title}" />
     <meta name="twitter:description" content="${description}" />
     <meta name="twitter:image" content="https://www.radev.online/og-image.png" />
-    <meta name="robots" content="${robots}" />`
+     <meta name="robots" content="${robots}" />
+     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.radev.online/#organization","name":"RadevSec","url":"https://www.radev.online","logo":"https://www.radev.online/brand/radevsec-logo.png","email":"mailto:info@radev.online","telephone":"+237682797217","description":"RadevSec combines professional cybersecurity services, proprietary software and measurable security management.","areaServed":{"@type":"Country","name":"Cameroon"}}</script>
+     <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://www.radev.online/#website","name":"RadevSec","url":"https://www.radev.online","publisher":{"@id":"https://www.radev.online/#organization"}}</script>`
 }
 
 function render(template, page) {
@@ -66,10 +68,11 @@ const notFound = render(template, {
 await fs.writeFile(path.join(dist, '404.html'), notFound)
 
 const publicRoutes = routes.filter((page) => !page.noindex && page.path !== '/')
+const lastmod = new Date().toISOString().slice(0, 10)
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.radev.online/</loc></url>
-${publicRoutes.map((page) => `  <url><loc>https://www.radev.online${page.path}</loc></url>`).join('\n')}
+  <url><loc>https://www.radev.online/</loc><lastmod>${lastmod}</lastmod></url>
+${publicRoutes.map((page) => `  <url><loc>https://www.radev.online${page.path}</loc><lastmod>${lastmod}</lastmod></url>`).join('\n')}
 </urlset>
 `
 await fs.writeFile(path.join(dist, 'sitemap.xml'), sitemap)

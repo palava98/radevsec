@@ -15,6 +15,8 @@ export type Plan = {
   slug: string
   name: string
   price: number
+  monthlyPrice: number
+  annualSavings: number
   purpose: string
   summary: string
   inherits: string | null
@@ -28,7 +30,9 @@ export const plans: Plan[] = [
   {
     slug: 'starter',
     name: 'Starter',
-    price: 800000,
+    price: 1500,
+    monthlyPrice: 150,
+    annualSavings: 300,
     purpose: 'Foundational employee cybersecurity awareness.',
     summary:
       'A structured awareness programme for organisations that need to build a consistent baseline among employees.',
@@ -64,7 +68,9 @@ export const plans: Plan[] = [
   {
     slug: 'basic',
     name: 'Basic',
-    price: 1700000,
+    price: 3120,
+    monthlyPrice: 312,
+    annualSavings: 624,
     purpose: 'Foundational technical security assessment and cybersecurity guidance.',
     summary:
       'Awareness training plus a first structured look at technical exposure, with a playbook to guide the year.',
@@ -99,7 +105,9 @@ export const plans: Plan[] = [
   {
     slug: 'standard',
     name: 'Standard',
-    price: 3000000,
+    price: 5140,
+    monthlyPrice: 514,
+    annualSavings: 1028,
     purpose: 'Recurring security assessments and structured remediation tracking.',
     summary:
       'A quarterly assessment rhythm with a central register, retesting and regular reporting to both IT and senior management.',
@@ -135,7 +143,9 @@ export const plans: Plan[] = [
   {
     slug: 'pro',
     name: 'Pro',
-    price: 5000000,
+    price: 9170,
+    monthlyPrice: 917,
+    annualSavings: 1834,
     purpose: 'Advanced cybersecurity oversight, threat intelligence and incident preparedness.',
     summary:
       'Quarterly assessments plus threat briefs, an incident allowance and an annual tabletop exercise.',
@@ -174,7 +184,9 @@ export const plans: Plan[] = [
   {
     slug: 'enterprise',
     name: 'Enterprise',
-    price: 7000000,
+    price: 11990,
+    monthlyPrice: 1199,
+    annualSavings: 2398,
     purpose:
       'Comprehensive cybersecurity governance, risk visibility and executive oversight.',
     summary:
@@ -231,8 +243,8 @@ export const comparisonRows: { key: ComparisonKey; label: string }[] = [
 ]
 
 export const commercialNotes = [
-  'All prices are annual subscription prices in Central African CFA francs (XAF).',
-  'Where monthly instalments are offered, they are payment arrangements against an annual contract. The annual contract value remains the price shown, and instalment terms are confirmed in writing before the engagement begins.',
+  'Annual prices are shown in USD. Monthly billing carries a 20% premium over the equivalent annual price divided by twelve.',
+  'Annual billing is the discounted commitment. Monthly billing is not a payment plan against an annual contract; the selected billing period is confirmed in writing before the engagement begins.',
   'Asset allowances are combined across all asset categories, not allocated per category.',
   'Web applications are separately scoped and quoted.',
   'Additional assets and work outside the package scope require a separate quotation.',
@@ -243,5 +255,9 @@ export const commercialNotes = [
 ]
 
 export function formatPrice(price: number): string {
-  return new Intl.NumberFormat('en-US').format(price)
+  return new Intl.NumberFormat('en-US', {
+    style: 'currency',
+    currency: 'USD',
+    maximumFractionDigits: 0,
+  }).format(price)
 }

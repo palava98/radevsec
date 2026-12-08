@@ -138,10 +138,10 @@ export function ContactPage() {
                     Review our services
                   </Link>
                   <Link
-                    to="/plans"
+                    to="/services#packages"
                     className="text-xs font-semibold text-ink underline decoration-brand/50 underline-offset-4 hover:decoration-brand"
                   >
-                    Compare subscription plans
+                    Compare service packages
                   </Link>
                 </div>
               </div>

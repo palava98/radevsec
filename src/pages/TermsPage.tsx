@@ -59,7 +59,7 @@ export function TermsPage() {
 
         <h2 id="services-subscriptions">Services and subscriptions</h2>
         <ul>
-          <li>Subscription packages are annual contracts. Prices are stated in XAF.</li>
+          <li>Service packages are offered with monthly or annual billing. Prices are stated in USD.</li>
           <li>
             Where monthly instalments are offered, they are payment arrangements against an annual
             contract, not a separate monthly subscription.

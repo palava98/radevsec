@@ -24,8 +24,8 @@ export function InsightsPage() {
       <PageHeader
         index="06"
         label="Resources / Insights"
-        title="Practical cybersecurity guidance, without the noise."
-        intro="A knowledge section for organisations that need clear explanations of security issues, not alarmist headlines. Articles are being prepared and will be published here with a category and date."
+        title="Technical work, research and guidance—clearly labelled."
+        intro="Insights will distinguish completed projects, ongoing work, research, demonstrations and educational articles. We will publish only material that can be supported."
         aside={
           <div className="border-t border-line pt-4">
             <p className="meta">Editorial status</p>
@@ -42,8 +42,8 @@ export function InsightsPage() {
           <SectionHeading
             index="01"
             label="Editorial note"
-            title="The section is being built before it is filled."
-            description="We would rather publish nothing than publish undated, unreviewed or invented material. The layout below is a working template, clearly marked as such."
+            title="Evidence before publication."
+            description="We would rather publish nothing than present fictional client work, unsupported findings or an undated template as a real result."
           />
 
           <div className="mt-10 grid gap-8 lg:mt-14 lg:grid-cols-12">
@@ -62,6 +62,35 @@ export function InsightsPage() {
                 View article layout
               </ButtonLink>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="border-b border-line bg-paper py-20 lg:py-28">
+        <div className="container-page">
+          <SectionHeading
+            index="02"
+            label="What will appear here"
+            title="A clear label for every kind of work."
+            description="The same standards apply to security assessments, internal tools, research notes and practical educational articles."
+          />
+          <div className="mt-12 grid gap-px border border-line bg-line md:grid-cols-2 lg:mt-16 lg:grid-cols-3">
+            {[
+              ['Completed projects', 'Authorised work described without overstating the result.'],
+              ['Ongoing projects', 'Work in progress, clearly marked as ongoing.'],
+              ['Research and analysis', 'Security research and threat intelligence with sources and dates.'],
+              ['Technical demonstrations', 'Reproducible demonstrations using owned or authorised systems.'],
+              ['Educational articles', 'Practical guidance for teams and business leaders.'],
+              ['Industry analysis', 'Context on cybersecurity, risk and technology for businesses.'],
+            ].map(([title, description], index) => (
+              <article key={title} className="bg-paper p-6 lg:p-7">
+                <span className="font-mono text-[10px] tracking-[0.14em] text-brand">
+                  {String(index + 1).padStart(2, '0')}
+                </span>
+                <h3 className="mt-5 text-[1.05rem] font-semibold text-ink">{title}</h3>
+                <p className="mt-2.5 text-sm leading-[1.7] text-muted">{description}</p>
+              </article>
+            ))}
           </div>
         </div>
       </section>
