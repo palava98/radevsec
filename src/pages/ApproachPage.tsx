@@ -147,7 +147,7 @@ export function ApproachPage() {
         eyebrow="Apply the approach"
         title="A scoped engagement starts with a short conversation."
         description="Bring your current concerns, the systems involved and the constraints your team works within. We will explain what can be assessed, what cannot, and what the work would involve."
-        secondaryLabel="Review Subscription Plans"
+        secondaryLabel="Review Service Packages"
       />
     </>
   )

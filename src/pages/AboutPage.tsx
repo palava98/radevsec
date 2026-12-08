@@ -23,8 +23,8 @@ export function AboutPage() {
       <PageHeader
         index="02"
         label="About RADEVSEC"
-        title="A cybersecurity practice built around clarity and restraint."
-        intro="RADEVSEC is a cybersecurity company based in Cameroon. We help organisations understand their security risks, protect their digital infrastructure and improve their posture through practical, structured work."
+        title="Professional security, proprietary technology, measurable progress."
+        intro="RadevSec combines professional cybersecurity services, proprietary software and measurable security management to help businesses strengthen their security posture."
         aside={
           <dl className="grid grid-cols-2 gap-4 border-t border-line pt-4">
             <div>
@@ -54,32 +54,29 @@ export function AboutPage() {
             <div className="lg:col-span-7">
               <div className="space-y-4 text-[0.9375rem] leading-[1.8] text-muted sm:text-base">
                 <p>
-                  RADEVSEC is a cybersecurity company serving organisations that need a clear,
-                  practical view of their security risk. Our work covers assessment, awareness,
-                  cloud security, incident response, threat intelligence and governance support.
+                  RadevSec helps organisations understand their exposure, protect digital
+                  infrastructure and make better security decisions. Services cover assessments,
+                  awareness, cloud security, incident response, threat intelligence and governance
+                  support.
                 </p>
                 <p>
-                  Security is not only a technical problem. It affects operations, customer trust
-                  and the decisions leadership has to make. We therefore present findings in two
-                  forms: the technical evidence your team needs, and the business context your
-                  decision-makers need.
+                  Our differentiation is the connection between hands-on security work, software
+                  that supports it and management information that makes progress easier to see.
                 </p>
               </div>
 
               <div className="mt-10 grid gap-8 border-t border-line pt-8 sm:grid-cols-2">
                 <div>
                   <Eyebrow>Mission</Eyebrow>
-                  <p className="mt-4 text-[0.9375rem] leading-[1.75] text-ink">
-                    To help organisations strengthen their cybersecurity through practical
-                    assessments, security guidance and structured risk management.
-                  </p>
+                    <p className="mt-4 text-[0.9375rem] leading-[1.75] text-ink">
+                     Make cybersecurity clearer, more practical and easier to improve.
+                   </p>
                 </div>
                 <div>
                   <Eyebrow>Vision</Eyebrow>
-                  <p className="mt-4 text-[0.9375rem] leading-[1.75] text-ink">
-                    To become a trusted cybersecurity partner for organisations in Cameroon and
-                    beyond.
-                  </p>
+                    <p className="mt-4 text-[0.9375rem] leading-[1.75] text-ink">
+                     Help businesses build stronger, measurable cyber resilience.
+                   </p>
                 </div>
               </div>
 
@@ -91,12 +88,11 @@ export function AboutPage() {
             <figure className="lg:col-span-5">
               <div className="border-t-2 border-brand">
                 <picture>
-                  <source srcSet="/images/office-corridor.webp" type="image/webp" />
                   <img
-                    src="/images/office-corridor.jpg"
-                    alt="A glass-walled corridor in a modern office building"
-                    width={1200}
-                    height={900}
+                    src="/images/about-team.webp"
+                    alt="Professionals collaborating around a table in a bright office"
+                    width={2000}
+                    height={1125}
                     loading="lazy"
                     decoding="async"
                     className="aspect-[4/3] w-full object-cover"
@@ -193,7 +189,7 @@ export function AboutPage() {
               <ul className="mt-5 divide-y divide-line border-y border-line">
                 {[
                   'Service scope, inclusions and exclusions',
-                  'Annual prices in XAF',
+                  'Annual and monthly prices in USD',
                   'Known limitations and dependencies',
                   'Contact routes that work',
                 ].map((item) => (

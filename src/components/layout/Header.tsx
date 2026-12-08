@@ -27,7 +27,7 @@ export function Header() {
           <p className="font-mono text-[9.5px] uppercase tracking-[0.16em] text-white/50">
             Cybersecurity advisory · Cameroon · International
           </p>
-          <p className="hidden font-mono text-[9.5px] uppercase tracking-[0.16em] text-white/40 sm:block">
+          <p className="hidden font-mono text-[9.5px] uppercase tracking-[0.16em] text-white/60 sm:block">
             {siteConfig.supportingPhrase}
           </p>
         </div>

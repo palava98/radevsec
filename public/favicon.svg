@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title>RadevSec</title>
+  <rect width="64" height="64" rx="8" fill="#0b0b0c"/>
+  <path d="M17 12h18c8 0 13 4 13 11 0 5-3 9-8 10l10 19H39l-8-17h-5v17H17V12Zm9 8v8h8c3 0 5-1 5-4s-2-4-5-4h-8Z" fill="#fff"/>
+  <path d="M17 52h31" stroke="#e11b2c" stroke-width="4"/>
+</svg>

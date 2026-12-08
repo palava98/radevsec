@@ -11,6 +11,12 @@
 - Contact form validation, honeypot, consent handling and Cloudflare Pages Function integration.
 - Careers page with role-specific application links, validation, private document handling design,
   D1 metadata storage and R2 document storage integration.
+- Services page now includes the five approved USD packages with accessible monthly/annual billing
+  selection and exact annual savings.
+- Supplied photography was inspected, assigned to appropriate sections, converted to WebP and
+  documented in `CREDITS.md`.
+- Added a security disclosure file, SVG favicon, stronger Worker security headers and prerendered
+  Organization/WebSite structured data.
 - Clear inactive-delivery state when email environment variables are not configured.
 - Plan prices and scope notes checked against the supplied brief.
 

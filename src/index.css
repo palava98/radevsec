@@ -150,8 +150,64 @@
     scrollbar-color: #b9b9b4 #eeeee9;
     scrollbar-width: thin;
   }
+
+  /* The brighter red preserves the brand accent while meeting contrast on dark panels. */
+  .bg-ink .text-brand,
+  .bg-charcoal .text-brand,
+  .bg-graphite .text-brand {
+    color: #ff6570;
+  }
+
+  .bg-ink [class~="text-white/25"],
+  .bg-ink [class~="text-white/30"],
+  .bg-ink [class~="text-white/35"],
+  .bg-ink [class~="text-white/40"],
+  .bg-ink [class~="text-white/45"],
+  .bg-ink [class~="text-white/50"],
+  .bg-charcoal [class~="text-white/25"],
+  .bg-charcoal [class~="text-white/30"],
+  .bg-charcoal [class~="text-white/35"],
+  .bg-charcoal [class~="text-white/40"],
+  .bg-charcoal [class~="text-white/45"],
+  .bg-charcoal [class~="text-white/50"],
+  .bg-graphite [class~="text-white/25"],
+  .bg-graphite [class~="text-white/30"],
+  .bg-graphite [class~="text-white/35"],
+  .bg-graphite [class~="text-white/40"],
+  .bg-graphite [class~="text-white/45"],
+  .bg-graphite [class~="text-white/50"] {
+    color: #a6a6ac;
+  }
 }
 
 @utility text-balance {
   text-wrap: balance;
+}
+
+/* Contrast overrides are intentionally outside the component layer so they win over opacity utilities. */
+.bg-ink [class~="text-white/25"],
+.bg-ink [class~="text-white/30"],
+.bg-ink [class~="text-white/35"],
+.bg-ink [class~="text-white/40"],
+.bg-ink [class~="text-white/45"],
+.bg-ink [class~="text-white/50"],
+.bg-charcoal [class~="text-white/25"],
+.bg-charcoal [class~="text-white/30"],
+.bg-charcoal [class~="text-white/35"],
+.bg-charcoal [class~="text-white/40"],
+.bg-charcoal [class~="text-white/45"],
+.bg-charcoal [class~="text-white/50"],
+.bg-graphite [class~="text-white/25"],
+.bg-graphite [class~="text-white/30"],
+.bg-graphite [class~="text-white/35"],
+.bg-graphite [class~="text-white/40"],
+.bg-graphite [class~="text-white/45"],
+.bg-graphite [class~="text-white/50"] {
+  color: #a6a6ac;
+}
+
+.bg-ink .text-brand,
+.bg-charcoal .text-brand,
+.bg-graphite .text-brand {
+  color: #ff6570;
 }

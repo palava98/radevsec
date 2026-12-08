@@ -7,7 +7,6 @@ import { CtaSection } from '../components/ui/CtaSection'
 import { Eyebrow } from '../components/ui/Eyebrow'
 import { SectionHeading } from '../components/ui/SectionHeading'
 import { homeApproach, whyRadevsec } from '../data/content'
-import { plans, formatPrice } from '../data/plans'
 import { services } from '../data/services'
 import seoData from '../data/seo.json'
 
@@ -30,16 +29,17 @@ export function HomePage() {
               <Eyebrow tone="dark">Cybersecurity advisory — Cameroon</Eyebrow>
 
               <h1 className="display-1 mt-6 text-white">
-                Protecting Your Business.
+                Cybersecurity Services That Help Businesses
                 <span className="block">
-                  Securing Your Future<span className="text-brand">.</span>
+                  Stay Secure<span className="text-brand">.</span>
                 </span>
               </h1>
 
               <p className="mt-6 max-w-xl text-[1.0625rem] leading-[1.7] text-white/65">
-                RADEVSEC provides practical cybersecurity services that help businesses
-                identify vulnerabilities, manage digital risks and strengthen the security of
-                their technology environments.
+                RadevSec is a cybersecurity company providing professional security services and
+                technology-driven solutions to help businesses identify risks, strengthen their
+                security posture and build cyber resilience. We combine practical expertise,
+                proprietary software and measurable security management.
               </p>
 
               <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -69,12 +69,11 @@ export function HomePage() {
 
             <div className="relative -mx-5 min-h-[340px] sm:-mx-8 sm:min-h-[420px] lg:col-span-5 lg:mx-0 lg:min-h-0">
               <picture>
-                <source srcSet="/images/hero-architecture.webp" type="image/webp" />
                 <img
-                  src="/images/hero-architecture.jpg"
-                  alt="Modern glass office building at dusk"
-                  width={1200}
-                  height={1500}
+                  src="/images/homepage-fibre.webp"
+                  alt="Illuminated fibre-optic cables representing secure digital infrastructure"
+                  width={1333}
+                  height={2000}
                   fetchPriority="high"
                   decoding="async"
                   className="absolute inset-0 h-full w-full object-cover"
@@ -297,17 +296,23 @@ export function HomePage() {
         <div className="container-page">
           <SectionHeading
             index="05"
-            label="Subscription plans"
-            title="Annual packages, stated in full."
-            description="Five subscriptions build from awareness training to governance and risk oversight. Prices are annual and quoted in XAF."
-            action={<ArrowLink to="/plans">Compare all plans</ArrowLink>}
+            label="Service packages"
+            title="Security support with clear scope and pricing."
+            description="Five structured engagements build from awareness training to governance and risk oversight. Prices are displayed in USD with monthly and annual billing options."
+            action={<ArrowLink to="/services#packages">Compare packages</ArrowLink>}
           />
 
           <div className="mt-10 border-t border-ink/15 lg:mt-14">
-            {plans.map((plan, index) => (
+            {[
+              ['Starter', 'Foundational employee cybersecurity awareness.', '$1,500 / year'],
+              ['Basic', 'Technical assessment and cybersecurity guidance.', '$3,120 / year'],
+              ['Standard', 'Recurring assessments and remediation tracking.', '$5,140 / year'],
+              ['Pro', 'Advanced oversight, threat intelligence and preparedness.', '$9,170 / year'],
+              ['Enterprise', 'Governance, risk visibility and executive oversight.', '$11,990 / year'],
+            ].map(([name, purpose, price], index) => (
               <Link
-                key={plan.slug}
-                to={`/plans#${plan.slug}`}
+                key={name}
+                to="/services#packages"
                 className="group grid gap-2 border-b border-ink/15 py-5 transition-colors duration-200 hover:bg-white/60 md:grid-cols-12 md:items-center md:gap-6 md:px-3"
               >
                 <div className="flex items-baseline gap-3 md:col-span-2">
@@ -315,14 +320,13 @@ export function HomePage() {
                     {String(index + 1).padStart(2, '0')}
                   </span>
                   <h3 className="text-lg font-semibold tracking-[-0.01em] text-ink transition-colors duration-200 group-hover:text-brand">
-                    {plan.name}
+                    {name}
                   </h3>
                 </div>
-                <p className="text-sm leading-relaxed text-muted md:col-span-5">{plan.purpose}</p>
+                <p className="text-sm leading-relaxed text-muted md:col-span-5">{purpose}</p>
                 <p className="font-mono text-[12px] tracking-[-0.01em] text-ink md:col-span-3 md:text-right">
-                  {formatPrice(plan.price)}{' '}
+                  {price}{' '}
                   <span className="text-[10px] uppercase tracking-[0.08em] text-muted">
-                    XAF / year
                   </span>
                 </p>
                 <span className="hidden justify-end md:col-span-2 md:flex">
@@ -337,12 +341,11 @@ export function HomePage() {
 
           <div className="mt-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
             <p className="max-w-xl text-xs leading-relaxed text-muted">
-              Monthly instalments, where offered, are payment arrangements against an annual
-              contract. All technical assessments require written authorisation and an agreed
-              scope.
+              Annual billing is the discounted commitment; monthly billing carries a 20% premium.
+              All technical assessments require written authorisation and an agreed scope.
             </p>
-            <ButtonLink to="/plans" variant="secondary" showArrow>
-              View full comparison
+            <ButtonLink to="/services#packages" variant="secondary" showArrow>
+              View full packages
             </ButtonLink>
           </div>
         </div>
