@@ -38,7 +38,7 @@ export function NotFoundPage() {
               <ul className="mt-4 divide-y divide-line border-y border-line">
                 {[
                   { label: 'Services', to: '/services' },
-                  { label: 'Service packages', to: '/services#packages' },
+                  { label: 'Cybersecurity services', to: '/services' },
                   { label: 'Our approach', to: '/approach' },
                   { label: 'Insights', to: '/insights' },
                 ].map((item) => (

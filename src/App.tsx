@@ -23,7 +23,7 @@ export default function App() {
           <Route index element={<HomePage />} />
           <Route path="about" element={<AboutPage />} />
           <Route path="services" element={<ServicesPage />} />
-          <Route path="plans" element={<Navigate to="/services#packages" replace />} />
+          <Route path="plans" element={<Navigate to="/services" replace />} />
           <Route path="approach" element={<ApproachPage />} />
           <Route path="insights" element={<InsightsPage />} />
           <Route path="insights/article-template" element={<ArticleTemplatePage />} />

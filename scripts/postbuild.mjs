@@ -61,6 +61,7 @@ const routeContent = {
     sections: [
       ['Cybersecurity services for businesses', 'Explore security assessments, awareness training, cloud security, incident response, threat intelligence and risk management support.', '/services', 'Explore cybersecurity services'],
       ['A clear, evidence-led approach', 'Engagements are scoped in writing, carried out within agreed boundaries and reported in language technical and management teams can use.', '/approach', 'See our cybersecurity approach'],
+      ['The Person Behind RadevSecurity', 'RadevSecurity was founded by Ryan Fonyam Asaah, Founder & CEO, to help businesses strengthen cybersecurity through practical expertise and responsible security practices.', '/about#founder', 'Meet Our Founder'],
     ],
   },
   '/about': {
@@ -70,6 +71,7 @@ const routeContent = {
     sections: [
       ['Our purpose', 'Our purpose is to make cybersecurity clearer, more practical and easier to improve for businesses in Cameroon and beyond.', '/approach', 'Learn how we work'],
       ['Our operating principles', 'We value evidence, confidentiality, defined scope and recommendations that account for the environment an organisation actually operates.', '/services', 'View our services'],
+      ['Meet Our Founder', 'Ryan Fonyam Asaah is the Founder & CEO of RadevSecurity (RadevSec). His approach is rooted in practical cybersecurity experience and actionable measures for real-world risks.', '/about#founder', 'Read the founder profile'],
     ],
   },
   '/services': {

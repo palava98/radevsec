@@ -22,8 +22,8 @@ export function CtaSection({
   description = 'Tell us what you are trying to protect, what concerns you and where your current visibility is limited. We will use that conversation to establish whether a scoped engagement makes sense.',
   primaryLabel = 'Request a Consultation',
   primaryTo = '/contact',
-  secondaryLabel = 'Explore Service Packages',
-  secondaryTo = '/services#packages',
+  secondaryLabel = 'Explore Our Services',
+  secondaryTo = '/services',
 }: CtaSectionProps) {
   return (
     <section className="border-t border-white/10 bg-charcoal text-white">

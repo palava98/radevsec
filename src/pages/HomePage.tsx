@@ -292,66 +292,39 @@ export function HomePage() {
         </div>
       </section>
 
-      <section className="border-y border-line bg-smoke py-20 lg:py-28">
+      <section id="founder" className="border-y border-line bg-smoke py-20 lg:py-28">
         <div className="container-page">
-          <SectionHeading
-            index="05"
-            label="Service packages"
-            title="Security support with clear scope and pricing."
-            description="Five structured engagements build from awareness training to governance and risk oversight. Prices are displayed in USD with monthly and annual billing options."
-            action={<ArrowLink to="/services#packages">Compare packages</ArrowLink>}
-          />
-
-          <div className="mt-10 border-t border-ink/15 lg:mt-14">
-            {[
-              ['Starter', 'Foundational employee cybersecurity awareness.', '$1,500 / year'],
-              ['Basic', 'Technical assessment and cybersecurity guidance.', '$3,120 / year'],
-              ['Standard', 'Recurring assessments and remediation tracking.', '$5,140 / year'],
-              ['Pro', 'Advanced oversight, threat intelligence and preparedness.', '$9,170 / year'],
-              ['Enterprise', 'Governance, risk visibility and executive oversight.', '$11,990 / year'],
-            ].map(([name, purpose, price], index) => (
-              <Link
-                key={name}
-                to="/services#packages"
-                className="group grid gap-2 border-b border-ink/15 py-5 transition-colors duration-200 hover:bg-white/60 md:grid-cols-12 md:items-center md:gap-6 md:px-3"
-              >
-                <div className="flex items-baseline gap-3 md:col-span-2">
-                  <span className="font-mono text-[10px] tracking-[0.14em] text-brand">
-                    {String(index + 1).padStart(2, '0')}
-                  </span>
-                  <h3 className="text-lg font-semibold tracking-[-0.01em] text-ink transition-colors duration-200 group-hover:text-brand">
-                    {name}
-                  </h3>
-                </div>
-                <p className="text-sm leading-relaxed text-muted md:col-span-5">{purpose}</p>
-                <p className="font-mono text-[12px] tracking-[-0.01em] text-ink md:col-span-3 md:text-right">
-                  {price}{' '}
-                  <span className="text-[10px] uppercase tracking-[0.08em] text-muted">
-                  </span>
-                </p>
-                <span className="hidden justify-end md:col-span-2 md:flex">
-                  <ArrowUpRight
-                    aria-hidden="true"
-                    className="h-4 w-4 text-muted transition-all duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-brand"
-                  />
-                </span>
-              </Link>
-            ))}
-          </div>
-
-          <div className="mt-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-            <p className="max-w-xl text-xs leading-relaxed text-muted">
-              Annual billing is the discounted commitment; monthly billing carries a 20% premium.
-              All technical assessments require written authorisation and an agreed scope.
-            </p>
-            <ButtonLink to="/services#packages" variant="secondary" showArrow>
-              View full packages
-            </ButtonLink>
+          <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
+            <figure className="lg:col-span-5">
+              <img
+                src="/images/founder-ryan-fonyam-asaah.webp"
+                alt="Ryan Fonyam Asaah, Founder and CEO of RadevSecurity."
+                width={1440}
+                height={2560}
+                loading="lazy"
+                decoding="async"
+                className="aspect-[4/5] w-full object-cover object-[center_28%]"
+              />
+            </figure>
+            <div className="lg:col-span-6 lg:col-start-7">
+              <p className="meta">Founder profile</p>
+              <h2 className="display-2 mt-4 text-ink">The Person Behind RadevSecurity</h2>
+              <p className="mt-5 text-xl font-semibold text-ink">Ryan Fonyam Asaah</p>
+              <p className="mt-1 text-sm font-medium text-brand">Founder &amp; CEO</p>
+              <p className="mt-5 max-w-xl text-[0.9375rem] leading-[1.8] text-muted sm:text-base">
+                RadevSecurity was founded by Ryan Fonyam Asaah with a vision to help businesses
+                strengthen their cybersecurity through practical expertise, responsible security
+                practices, and solutions that address real-world risks.
+              </p>
+              <ArrowLink to="/about#founder" className="mt-7">
+                Meet Our Founder
+              </ArrowLink>
+            </div>
           </div>
         </div>
       </section>
 
-      <CtaSection index="06" eyebrow="Next step" secondaryLabel="Explore Our Services" />
+      <CtaSection index="05" eyebrow="Next step" secondaryLabel="Explore Our Services" />
     </>
   )
 }
