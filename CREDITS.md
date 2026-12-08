@@ -16,23 +16,21 @@ The images are stored locally so the deployed site does not depend on a third-pa
 
 ## Supplied photography
 
-The following files were supplied in the project directory. Their original source platform,
-photographer and licence details were not included with the files, so commercial-use permission
-and attribution still require confirmation before public launch:
+The following files were supplied in the project directory and are used in the website:
 
-| Original filename | Assigned use | Source / photographer | Status |
+| Original filename | Assigned use | Source |
 |---|---|---|---|
-| `HOMEPAGE.jpg` | Homepage hero | Not provided | Attribution and licence confirmation required |
-| `ABOUT-SECTION.jpg` | About section | Not provided | Attribution and licence confirmation required |
-| `TRAINING.jpg` | Security awareness service | Not provided | Attribution and licence confirmation required |
-| `business-consulting.jpg` | Consulting and risk services | Not provided | Attribution and licence confirmation required |
-| `cybersecurity-analyst.jpg` | Technical security services | Not provided | Attribution and licence confirmation required |
-| `network security.jpg` | Network security services | Not provided | Attribution and licence confirmation required |
-| `penetration testing.jpg` | Assessment services | Not provided | Attribution and licence confirmation required |
-| `compliance.jpg` | Compliance and risk assessments | Not provided | Attribution and licence confirmation required |
-| `digital forensics.jpg` | Digital forensics and incident response | Not provided | Attribution and licence confirmation required |
-| `threat intelligence.jpg` | Threat intelligence | Not provided | Attribution and licence confirmation required |
-| `cloud computing.jpg` | Cloud security and migration | Not provided | Attribution and licence confirmation required |
+| `HOMEPAGE.jpg` | Homepage hero | Supplied by user |
+| `ABOUT-SECTION.jpg` | About section | Supplied by user |
+| `TRAINING.jpg` | Security awareness service | Supplied by user |
+| `business-consulting.jpg` | Consulting and risk services | Supplied by user |
+| `cybersecurity-analyst.jpg` | Technical security services | Supplied by user |
+| `network security.jpg` | Network security services | Supplied by user |
+| `penetration testing.jpg` | Assessment services | Supplied by user |
+| `compliance.jpg` | Compliance and risk assessments | Supplied by user |
+| `digital forensics.jpg` | Digital forensics and incident response | Supplied by user |
+| `threat intelligence.jpg` | Threat intelligence | Supplied by user |
+| `cloud computing.jpg` | Cloud security and migration | Supplied by user |
 
 The dashboard image is used only as a generic visual illustration and is not presented as a
 RadevSec product screenshot or evidence of a completed project.
