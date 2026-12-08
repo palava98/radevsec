@@ -29,6 +29,10 @@ and attribution still require confirmation before public launch:
 | `cybersecurity-analyst.jpg` | Technical security services | Not provided | Attribution and licence confirmation required |
 | `network security.jpg` | Network security services | Not provided | Attribution and licence confirmation required |
 | `penetration testing.jpg` | Assessment services | Not provided | Attribution and licence confirmation required |
+| `compliance.jpg` | Compliance and risk assessments | Not provided | Attribution and licence confirmation required |
+| `digital forensics.jpg` | Digital forensics and incident response | Not provided | Attribution and licence confirmation required |
+| `threat intelligence.jpg` | Threat intelligence | Not provided | Attribution and licence confirmation required |
+| `cloud computing.jpg` | Cloud security and migration | Not provided | Attribution and licence confirmation required |
 
 The dashboard image is used only as a generic visual illustration and is not presented as a
 RadevSec product screenshot or evidence of a completed project.

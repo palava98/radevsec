@@ -27,20 +27,20 @@ const serviceImages: Record<string, { src: string; alt: string }> = {
     alt: 'Professional discussion around a laptop during a training session',
   },
   'cloud-security-migration': {
-    src: '/images/service-security-analyst.webp',
-    alt: 'Security analyst working with a computer in a dark environment',
+    src: '/images/service-cloud.webp',
+    alt: 'Server racks and network equipment in a data centre',
   },
   'digital-forensics-incident-response': {
-    src: '/images/service-security-analyst.webp',
-    alt: 'Security analyst working at a laptop',
+    src: '/images/service-forensics.webp',
+    alt: 'Magnifying glass and laptop representing digital evidence analysis',
   },
   'threat-intelligence': {
-    src: '/images/service-consulting.webp',
-    alt: 'Team collaborating around a table in a professional office',
+    src: '/images/service-threat-intelligence.webp',
+    alt: 'Person working across multiple laptops during technical research',
   },
   'compliance-risk-assessments': {
-    src: '/images/service-consulting.webp',
-    alt: 'Business professionals collaborating in a meeting',
+    src: '/images/service-compliance.webp',
+    alt: 'Legal scales and gavel representing governance and compliance',
   },
   'custom-security-solutions': {
     src: '/images/service-consulting.webp',
