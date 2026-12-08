@@ -9,7 +9,8 @@ import { SectionHeading } from '../components/ui/SectionHeading'
 import { editorialStandards, insightCategories } from '../data/content'
 import seoData from '../data/seo.json'
 
-const seo = seoData.insights
+// Retained as an unpublished draft component. The route is intentionally hidden until content is ready.
+const seo = seoData.home
 
 export function InsightsPage() {
   return (

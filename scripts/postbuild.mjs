@@ -49,7 +49,6 @@ const navigation = [
   ['/about', 'About'],
   ['/services', 'Services'],
   ['/careers', 'Careers'],
-  ['/insights', 'Insights'],
   ['/contact', 'Contact'],
 ]
 
@@ -90,14 +89,6 @@ const routeContent = {
     sections: [
       ['Current opportunities', 'Review the current areas of interest and the skills relevant to joining RadevSec. Applications and expressions of interest are handled through the careers page.', '/careers#opportunities', 'Explore career opportunities'],
       ['How to apply', 'Candidates can use the application form to share their contact details, area of interest and supporting information. Please do not include confidential client information.', '/careers#application', 'Open the application form'],
-    ],
-  },
-  '/insights': {
-    h1: 'Cybersecurity insights and resources.',
-    intro:
-      'RadevSec is preparing practical cybersecurity guidance for businesses and technology professionals. Published resources will appear here when they are ready.',
-    sections: [
-      ['A useful resource library', 'Future resources will cover security awareness, vulnerability management, business security, cloud security, threat intelligence and risk.', '/contact', 'Discuss a security question'],
     ],
   },
   '/contact': {

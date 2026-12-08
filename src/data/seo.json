@@ -23,12 +23,6 @@
     "description": "See how RADEVSEC scopes, delivers and reports cybersecurity engagements: discovery, written authorisation, assessment, validation, reporting and review.",
     "ogType": "website"
   },
-  "insights": {
-    "path": "/insights",
-    "title": "Resources & Insights — Cybersecurity Guidance | RADEVSEC",
-    "description": "RADEVSEC's cybersecurity knowledge hub: practical guidance on awareness, vulnerability management, business security, cloud security, threat intelligence and risk.",
-    "ogType": "website"
-  },
   "contact": {
     "path": "/contact",
     "title": "Contact RADEVSEC — Request a Cybersecurity Consultation",

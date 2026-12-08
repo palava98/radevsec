@@ -14,6 +14,8 @@
   robots directives, sitemap generation and Organization/WebSite JSON-LD.
 - Added honest service, careers, contact and Insights content without fabricated clients,
   testimonials, credentials, statistics or published articles.
+- Hidden the Insights route from navigation and indexing; direct `/insights` visits redirect home
+  until genuine content is published.
 - Added Ryan Fonyam Asaah's founder profile to the homepage and About page using the supplied
   `profile pic.jpeg` portrait, cropped and optimized as `public/images/founder-profile-landscape.webp`.
 - Removed the visible service-package pricing sections and commercial pricing note from the
