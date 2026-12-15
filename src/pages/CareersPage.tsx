@@ -72,6 +72,17 @@ export function CareersPage() {
             title="Three connected parts of one company."
             description="RadevSec brings together professional cybersecurity services, proprietary technology, and measurable security management for businesses."
           />
+          <figure className="mt-10 overflow-hidden border-t-2 border-brand lg:mt-14">
+            <img
+              src="/images/careers-team.webp"
+              alt="Professionals collaborating around computers in a modern workplace"
+              width={1067}
+              height={1600}
+              loading="lazy"
+              decoding="async"
+              className="aspect-[16/6] w-full object-cover object-center"
+            />
+          </figure>
           <div className="mt-12 grid gap-px border border-line bg-line md:grid-cols-3 lg:mt-16">
             {[
               ['01', 'Professional cybersecurity services', 'Authorised assessments, security guidance, and practical support for organisations.'],

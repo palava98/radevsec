@@ -104,6 +104,17 @@ export function ServicesPage() {
 
       <section className="py-14 lg:py-20">
         <div className="container-page">
+          <figure className="mb-10 overflow-hidden border-t-2 border-brand lg:mb-14">
+            <img
+              src="/images/services-cyber-team.webp"
+              alt="Cybersecurity professionals working together at computers"
+              width={1600}
+              height={1067}
+              loading="lazy"
+              decoding="async"
+              className="aspect-[16/5] w-full object-cover object-center"
+            />
+          </figure>
           <div className="grid gap-10 lg:grid-cols-12 lg:gap-10">
             <aside className="lg:col-span-3">
               <div className="lg:sticky lg:top-28">

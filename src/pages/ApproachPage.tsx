@@ -54,6 +54,17 @@ export function ApproachPage() {
             title="Seven stages, from first conversation to periodic review."
             description="The depth of each stage depends on the engagement. The sequence does not: scope and authorisation come before technical work, and reporting comes before recommendations are acted on."
           />
+          <figure className="mt-10 overflow-hidden border-t-2 border-brand lg:mt-14">
+            <img
+              src="/images/approach-meeting.webp"
+              alt="Business professionals reviewing charts and discussing a project"
+              width={1280}
+              height={771}
+              loading="lazy"
+              decoding="async"
+              className="aspect-[16/6] w-full object-cover object-center"
+            />
+          </figure>
 
           <ol className="mt-12 border-t border-line lg:mt-16">
             {approachSteps.map((step) => (

@@ -156,6 +156,17 @@ export function AboutPage() {
             title="The standards we hold ourselves to."
             description="These values shape how engagements are scoped, delivered and reported."
           />
+          <figure className="mt-10 overflow-hidden border-t-2 border-brand lg:mt-14">
+            <img
+              src="/images/about-team.webp"
+              alt="Professionals collaborating around a table in a bright office"
+              width={2000}
+              height={1125}
+              loading="lazy"
+              decoding="async"
+              className="aspect-[16/6] w-full object-cover object-center"
+            />
+          </figure>
 
           <div className="mt-12 grid gap-x-10 gap-y-9 md:grid-cols-2 lg:mt-16 lg:grid-cols-3">
             {values.map((value, index) => (

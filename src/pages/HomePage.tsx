@@ -104,6 +104,17 @@ export function HomePage() {
 
       <section aria-label="Service areas" className="border-b border-line bg-paper">
         <div className="container-page">
+          <figure className="overflow-hidden border-t-2 border-brand">
+            <img
+              src="/images/services-cyber-team.webp"
+              alt="Cybersecurity professionals working together at computers"
+              width={1600}
+              height={1067}
+              loading="lazy"
+              decoding="async"
+              className="aspect-[16/5] w-full object-cover object-center"
+            />
+          </figure>
           <div className="grid grid-cols-2 gap-px bg-line md:grid-cols-4">
             {services.map((service) => (
               <Link

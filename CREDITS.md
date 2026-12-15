@@ -11,6 +11,14 @@ the supplied artwork and are used without recolouring or redesigning the logo.
   downloaded through the Unsplash download endpoint.
 - `public/images/office-corridor.*` — Unsplash photo `photo-1497366754035-f200968a6e72`,
   downloaded through the Unsplash image endpoint.
+- `public/images/careers-team.*` — Pexels photo `12903173`, accessed from
+  `https://www.pexels.com/photo/12903173/`.
+- `public/images/services-cyber-team.*` — Tima Miroshnichenko, Pexels photo `5380597`, accessed
+  from `https://www.pexels.com/photo/people-using-computers-5380597/`.
+- `public/images/approach-meeting.*` — Pixabay photo `5382501`, accessed from
+  `https://pixabay.com/photos/work-office-team-company-internet-5382501/`.
+- Kaboompics candidate reviewed: `https://kaboompics.com/photo/39001/remote-work-laptop-workspace-at-desk-by-window`.
+  The site blocked automated retrieval, so it was not copied into the website.
 
 The images are stored locally so the deployed site does not depend on a third-party image host.
 
